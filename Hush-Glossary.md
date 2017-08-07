@@ -42,7 +42,7 @@ A test copy of a production cryptocoin network, which test transactions can happ
 
 # XCAT
 
-Cross chain atomic swaps, of which Counterparty is one protocol example.
+Cross chain atomic swaps
 
 # XCP
 
