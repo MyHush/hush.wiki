@@ -28,6 +28,10 @@ A zero knowledge messaging protocol built on top of Hush
 
 The protocol which Hush Messenger uses, which is compatible with any Zcash-based blockchain
 
+# HXCP
+
+The Hush Counterparty token
+
 # Miner
 
 A program that does computations and is rewarded Hush when it is the first to respond with a correct solution on the network.
