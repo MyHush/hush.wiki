@@ -8,6 +8,10 @@ Ticker for original Bitcoin.
 
 Ticker for new-ish Bitcoin Cash.
 
+# Counterparty
+
+...
+
 # ETH
 
 Ticker for the Ethereum Network
@@ -32,12 +36,17 @@ A program that does computations and is rewarded Hush when it is the first to re
 
 A group of miners that work together and share profits proportionately, instead of being all-or-none. Most individual miners are part of pools, since the largest miners are so much faster than small miners and so small miners would almost never "win the race".
 
+# Testnet
+
+A test copy of a production cryptocoin network, which test transactions can happen on. Used to verify new features, test out new spec changes, etc...
+
 # XCP
 The currency of the CounterParty spec.
 
 # Zcash
 
 A blockchain that is upstream from Hush, which Hush inherits all it's Zero-Knowledge features from.
+
 
 # ZEN
 
