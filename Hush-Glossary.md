@@ -32,7 +32,7 @@ The protocol which Hush Messenger uses, which is compatible with any Zcash-based
 
 A program that does computations and is rewarded Hush when it is the first to respond with a correct solution on the network.
 
-# Pool
+# Pool (Mining Pool)
 
 A group of miners that work together and share profits proportionately, instead of being all-or-none. Most individual miners are part of pools, since the largest miners are so much faster than small miners and so small miners would almost never "win the race".
 
@@ -55,7 +55,6 @@ The Hush Counterparty token
 # Zcash
 
 A blockchain that is upstream from Hush, which Hush inherits all it's Zero-Knowledge features from.
-
 
 # ZEN
 
