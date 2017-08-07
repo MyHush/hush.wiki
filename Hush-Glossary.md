@@ -10,7 +10,7 @@ Ticker for new-ish Bitcoin Cash.
 
 # Counterparty
 
-...
+A new type of Bitcoin transaction in development which allows for cross chain transactions.
 
 # ETH
 
