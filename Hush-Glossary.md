@@ -16,6 +16,14 @@ Ticker for the Ethereum Network
 
 Both the name of our network and the name of our currency.
 
+# Hush Messenger
+
+A zero knowledge messaging protocol built on top of Hush
+
+# Hush Messenger Protocol
+
+The protocol which Hush Messenger uses, which is compatible with any Zcash-based blockchain
+
 # Miner
 
 A program that does computations and is rewarded Hush when it is the first to respond with a correct solution on the network.
