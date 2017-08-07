@@ -28,8 +28,6 @@ A zero knowledge messaging protocol built on top of Hush
 
 The protocol which Hush Messenger uses, which is compatible with any Zcash-based blockchain
 
-
-
 # Miner
 
 A program that does computations and is rewarded Hush when it is the first to respond with a correct solution on the network.
@@ -42,7 +40,12 @@ A group of miners that work together and share profits proportionately, instead 
 
 A test copy of a production cryptocoin network, which test transactions can happen on. Used to verify new features, test out new spec changes, etc...
 
+# XCAT
+
+Cross chain atomic swaps, of which Counterparty is one protocol example.
+
 # XCP
+
 The currency of the CounterParty spec.
 
 # XHCP
