@@ -28,9 +28,7 @@ A zero knowledge messaging protocol built on top of Hush
 
 The protocol which Hush Messenger uses, which is compatible with any Zcash-based blockchain
 
-# HXCP
 
-The Hush Counterparty token
 
 # Miner
 
@@ -46,6 +44,10 @@ A test copy of a production cryptocoin network, which test transactions can happ
 
 # XCP
 The currency of the CounterParty spec.
+
+# XHCP
+
+The Hush Counterparty token
 
 # Zcash
 
