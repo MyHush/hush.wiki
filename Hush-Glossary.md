@@ -48,7 +48,7 @@ Cross chain atomic swaps
 
 The currency of the CounterParty spec.
 
-# XHCP
+# XHCP (eXtension Hush CounterParty)
 
 The Hush Counterparty token
 
