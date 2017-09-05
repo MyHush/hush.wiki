@@ -1,3 +1,5 @@
+- [Installing Hush](https://github.com/MyHush/hush/blob/master/INSTALL.md)
+- [Hush On Tor](https://github.com/madbuda/HushOnTor)
 - [Block Explorer](https://explorer.myhush.org)
 - [Block Explorer 2](https://explorer.myhush.network)
 - [Hush Puppy WebMiner](http://miner.myhush.org) (TLS coming soon)
