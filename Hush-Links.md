@@ -1,2 +1,3 @@
 - [Explorer](https://explorer.myhush.org)
-- [Explorer](https://explorer.myhush.org)
+- [Miner](https://miner.myhush.org)
+- [Hush Network](https://myhush.network)
