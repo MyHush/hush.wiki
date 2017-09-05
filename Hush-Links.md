@@ -1,3 +1,4 @@
 - [Explorer](https://explorer.myhush.org)
+- [Explorer](https://explorer.myhush.network)
 - [Miner](http://miner.myhush.org) (TLS coming soon)
 - [Hush Network](https://myhush.network)
